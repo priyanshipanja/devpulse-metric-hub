@@ -12,7 +12,7 @@ Built with **Zero External Dependencies** — leveraging Python's standard libra
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 - **Real-Time Telemetry Dashboard:**
   - Live throughput meters tracking CPU load, memory working sets, requests per second (RPS), and error margins with 2-second polling intervals.
@@ -29,7 +29,7 @@ Built with **Zero External Dependencies** — leveraging Python's standard libra
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```
 devpulse-metric-hub/
@@ -47,7 +47,7 @@ devpulse-metric-hub/
 
 ---
 
-## ⚡ Quickstart Guide
+## Quickstart Guide
 
 ### 1. Prerequisites
 - Python 3.8+ installed on your system.
@@ -73,7 +73,7 @@ http://localhost:5050
 
 ---
 
-## 📡 REST API Reference
+## REST API Reference
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -86,6 +86,6 @@ http://localhost:5050
 
 ---
 
-## 📜 License
+## License
 
 MIT License © [Priyanshi Panja](https://github.com/priyanshipanja)
